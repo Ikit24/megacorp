@@ -1,0 +1,67 @@
+[33mcommit 8634b3e0409757b92058606e2ecd1d32fd2565d1[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mbanned[m[33m, [m[1;32mmain[m[33m)[m
+Author: Attila <szszattila2@gmail.com>
+Date:   Sat Dec 19 08:00:49 2026 +0200
+
+    J: add banned file
+
+[33mcommit ef77456a697602a7a78e171ce7c0c0bba5eb3d5b[m
+Author: Attila <szszattila2@gmail.com>
+Date:   Tue Dec 15 10:00:55 2026 +0200
+
+    H: resolve conflicts
+
+[33mcommit 101a924a9372dbe841e0513fae6ff0843471f2c7[m
+Author: Attila <szszattila2@gmail.com>
+Date:   Tue Dec 15 10:00:25 2026 +0200
+
+    H: resolve conflicts
+
+[33mcommit 33e3c2b1d1c695f915a2dbd7db7c6e7231a633b4[m
+Merge: 4d1c019 389b19f
+Author: Attila <szszattila2@gmail.com>
+Date:   Tue Dec 15 09:57:54 2026 +0200
+
+    H: resolve conflicts
+
+[33mcommit 4d1c0199c4aeba835f0a04212ced2c9a8b8f2eca[m
+Author: Attila <szszattila2@gmail.com>
+Date:   Tue Dec 15 09:55:11 2026 +0200
+
+    G:
+
+[33mcommit 389b19fa68f859a769767b17a13bab1b0a5512bf[m
+Author: Attila <szszattila2@gmail.com>
+Date:   Tue Dec 15 09:53:53 2026 +0200
+
+    F:
+
+[33mcommit 47bf711bac251d9b6c97071fe9d83e4459f71371[m
+Merge: 11f32d1 1e02b1f
+Author: Attila <szszattila2@gmail.com>
+Date:   Tue Dec 15 09:49:35 2026 +0200
+
+    E: fine, Greg can have this one
+
+[33mcommit 1e02b1f638ce3e7f19b173f97d1760d9c2104645[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Author: Attila <szszattila2@gmail.com>
+Date:   Sun Dec 13 06:07:09 2026 +0200
+
+    D: add jayson to customers
+
+[33mcommit 11f32d14a9ce0ff07dc2020a1519456db3fa3975[m
+Author: Attila <szszattila2@gmail.com>
+Date:   Sun Dec 13 06:06:15 2026 +0200
+
+    C: update customers and partners
+
+[33mcommit 9432438685d8d72423c8e38dda3f1f8e31623f47[m
+Author: Attila <szszattila2@gmail.com>
+Date:   Sat Dec 12 13:30:01 2026 +0200
+
+    B: recovery
+
+[33mcommit 0d16f954dfda53be7e875da6a23698c428cf68af[m
+Author: wagslane <lane.c.wagner@gmail.com>
+Date:   Wed Jun 26 11:22:51 2024 -0600
+
+    A: The Founding of MegaCorp and the End of Art
